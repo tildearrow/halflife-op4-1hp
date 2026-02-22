@@ -5,6 +5,10 @@ one health point mod for Half-Life: Opposing Force.
 you start with 1 HP. you cannot heal. you cannot charge your vest.
 one hit and you're dead.
 
+## note
+
+this is for the pre-25th anniversary (steam\_legacy) version of the game. for the current version, see the `onehp-25` branch.
+
 ## why didn't you just use Bunnymod?
 
 - I didn't feel like using the installer/injector.
