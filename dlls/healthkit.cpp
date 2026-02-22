@@ -228,10 +228,11 @@ void CWallHealth::Use(CBaseEntity* pActivator, CBaseEntity* pCaller, USE_TYPE us
 
 
 	// charge the player
+        /*
 	if (player->TakeHealth(1, DMG_GENERIC))
 	{
 		m_iJuice--;
-	}
+	}*/
 
 	// govern the rate of charge
 	m_flNextCharge = gpGlobals->time + 0.1;

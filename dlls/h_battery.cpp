@@ -167,14 +167,16 @@ void CRecharge::Use(CBaseEntity* pActivator, CBaseEntity* pCaller, USE_TYPE useT
 
 
 	// charge the player
-	if (m_hActivator->pev->armorvalue < 100)
+        m_iJuice=0;
+        /*
+	if (m_hActivator->pev->armorvalue < 0)
 	{
 		m_iJuice--;
 		m_hActivator->pev->armorvalue += 1;
 
-		if (m_hActivator->pev->armorvalue > 100)
-			m_hActivator->pev->armorvalue = 100;
-	}
+		if (m_hActivator->pev->armorvalue > 0)
+			m_hActivator->pev->armorvalue = 0;
+	}*/
 
 	// govern the rate of charge
 	m_flNextCharge = gpGlobals->time + 0.1;
