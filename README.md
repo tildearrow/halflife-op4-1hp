@@ -1,3 +1,16 @@
+# SUPER半減期 (Super Half-Life)
+
+one health point mod for Half-Life: Opposing Force.
+
+you start with 1 HP. you cannot heal. you cannot charge your vest.
+one hit and you're dead.
+
+## why didn't you just use Bunnymod?
+
+- I didn't feel like using the installer/injector.
+- I doubted about its support for steam\_legacy. I prefer steam\_legacy as it resembles the original more than the anniversary update.
+- you can set your health, but not the health cap. this means you gotta be careful not to use first aid stations or health kits.
+
 # About
 
 [Half-Life Updated](https://github.com/twhl-community/halflife-updated), [Opposing Force Updated](https://github.com/twhl-community/halflife-op4-updated) and [Blue Shift Updated](https://github.com/twhl-community/halflife-bs-updated) are repositories that provide updated versions of the Half-Life SDK, targeted to the 3 Half-Life 1 PC games officially available.
